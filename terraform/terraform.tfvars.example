@@ -1,0 +1,21 @@
+# Copy this file to terraform.tfvars. The copied file is ignored by Git.
+# Never commit subscription IDs, tenant IDs, personal email addresses, or secrets.
+
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location        = "eastus"
+project_name    = "jja-governance"
+environment     = "dev"
+owner           = "Jubril Adams"
+cost_center     = "cloud-portfolio"
+
+allowed_locations = ["eastus", "centralus"]
+required_tags     = ["Environment", "Owner", "CostCenter", "ManagedBy"]
+
+# Keep these disabled for the first resource-group deployment.
+# Policy assignments require Resource Policy Contributor or Owner.
+enable_policy_assignments = false
+
+# Add a real address locally before enabling the budget.
+enable_budget        = false
+budget_amount        = 20
+budget_contact_emails = []

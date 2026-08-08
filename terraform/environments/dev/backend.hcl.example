@@ -1,0 +1,8 @@
+# Copy to backend.hcl after running scripts/bootstrap-state.ps1.
+# backend.hcl is ignored by Git because it contains subscription-specific names.
+
+resource_group_name  = "rg-jja-tfstate-eastus"
+storage_account_name = "replacewithbootstrapoutput"
+container_name       = "tfstate"
+key                  = "azure-governance/dev.tfstate"
+use_azuread_auth     = true
