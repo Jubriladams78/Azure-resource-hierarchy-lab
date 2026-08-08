@@ -1,0 +1,9 @@
+{
+  "if": {
+    "field": "tags['${tag_name}']",
+    "exists": "false"
+  },
+  "then": {
+    "effect": "deny"
+  }
+}
